@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: a647c76d0907eb3e4099bd9ebbef7ecbbf5bc412
+date: 2026-12-20T20:58:26+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 03: read-only FUSE, session locked view, unlock gate and chunk cache
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
