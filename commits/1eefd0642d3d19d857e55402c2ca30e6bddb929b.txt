@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 1eefd0642d3d19d857e55402c2ca30e6bddb929b
+date: 2026-12-20T19:08:37+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 02: authoritative newest copy, full stale validation, component-safe lock dirs and complete record/tail checks
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
