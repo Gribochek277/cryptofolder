@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: e7ab35eb8ce6ba250753c5357bbce012ebedcc1e
+date: 2026-12-20T17:48:25+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 02: lock metadata commits, restore failed superblocks, account garbage and add recovery tests
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
