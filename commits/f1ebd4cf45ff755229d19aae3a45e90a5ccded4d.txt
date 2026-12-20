@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: f1ebd4cf45ff755229d19aae3a45e90a5ccded4d
+date: 2026-12-20T07:22:46+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+Raise reviewer timeout to 90 minutes for the local model
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
