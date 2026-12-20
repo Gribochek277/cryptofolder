@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 284e3ec5f3d9c2c8fddf53f4d503b2ad2ced6e7f
+date: 2026-12-20T14:09:38+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 01: harden rollback, head recovery, export rename and TTY prompting
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
