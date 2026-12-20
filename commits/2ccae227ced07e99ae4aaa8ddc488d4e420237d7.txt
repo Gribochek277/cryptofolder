@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 2ccae227ced07e99ae4aaa8ddc488d4e420237d7
+date: 2026-12-20T15:59:25+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 02: slot rewrapping, cf passwd and v1 golden fixture
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
