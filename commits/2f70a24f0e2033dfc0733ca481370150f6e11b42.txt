@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 2f70a24f0e2033dfc0733ca481370150f6e11b42
+date: 2026-12-20T05:46:59+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+Move ticket store to docs/tasks and configure orchestration checks
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
