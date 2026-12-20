@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 9356913b4946e00ad663a5ac2b7471ed95eb8c82
+date: 2026-12-20T15:45:51+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 01: phase-specific adopt rollback, prompt timeout and UTF-8 word editing, bounded PTY tests
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
