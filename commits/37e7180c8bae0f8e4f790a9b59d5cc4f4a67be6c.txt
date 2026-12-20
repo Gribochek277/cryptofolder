@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 37e7180c8bae0f8e4f790a9b59d5cc4f4a67be6c
+date: 2026-12-21T01:53:35+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 03: enforce access masks, coordinate claim and descriptor locks, lock refcount state, backend selection, placeholder invalidation, real TTY prompt test, cache replacement
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
