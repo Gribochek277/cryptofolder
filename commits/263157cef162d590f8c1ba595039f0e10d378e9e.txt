@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 263157cef162d590f8c1ba595039f0e10d378e9e
+date: 2026-12-20T14:46:50+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 01: repeat verify before adopt cleanup, safe export swap, no-follow cleanup and superblock write checks
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
