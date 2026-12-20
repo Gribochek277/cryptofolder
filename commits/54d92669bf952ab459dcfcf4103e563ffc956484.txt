@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 54d92669bf952ab459dcfcf4103e563ffc956484
+date: 2026-12-20T05:36:12+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+Record architecture decisions: ADRs, CONTEXT, updated skeleton and tickets
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
