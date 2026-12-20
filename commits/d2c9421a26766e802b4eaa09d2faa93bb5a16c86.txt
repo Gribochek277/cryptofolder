@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: d2c9421a26766e802b4eaa09d2faa93bb5a16c86
+date: 2026-12-20T06:38:16+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+Simplify review config: rely on live-models extension for the review model
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
