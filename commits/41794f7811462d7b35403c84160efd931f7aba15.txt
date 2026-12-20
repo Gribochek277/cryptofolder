@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 41794f7811462d7b35403c84160efd931f7aba15
+date: 2026-12-20T20:17:40+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 02: clarify and test distinct slot tables across different commit sequences
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
