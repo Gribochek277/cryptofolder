@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: dc868ad6a825a93802a6f96ae831444ed6644a82
+date: 2026-12-20T19:56:08+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 02: hold exclusive vault lock for open lifetime, reject read-only writes and durable sync rollback
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
