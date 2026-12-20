@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 2918bf2103c3d4d60bba3d23825a6fa8a05a3034
+date: 2026-12-20T12:41:23+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 01: remove adopted source with restrictive directories
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
