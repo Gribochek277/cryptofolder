@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: ae760cea0daac8091cb4009858cff306cc1aaac8
+date: 2026-12-20T19:25:18+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 02: lock original descriptor, component-safe dirs and same-slot torn-head fallback test
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
