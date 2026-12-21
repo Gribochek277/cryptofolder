@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 8eb795a01256dd125acbdc740a49db5715dbbc0c
+date: 2026-12-21T20:28:47+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 06: lock keys and cache in RAM, harden dumps and tracing, and add wipe and retry regression tests
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
