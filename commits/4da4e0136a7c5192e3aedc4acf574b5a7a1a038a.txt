@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 4da4e0136a7c5192e3aedc4acf574b5a7a1a038a
+date: 2026-12-21T05:01:54+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 05: direct on-disk chunk validation, pre-rename identity and header recheck, verified complete temp before superblocks, post-commit compaction error reporting, test safety comments
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
