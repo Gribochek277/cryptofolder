@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 64d8da4c9a5eaee22e81495131efc7a18a4ecd70
+date: 2026-12-21T09:44:29+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 05: distinguish exchange verification errors, harden rollback failures, identity-safe session publication, deterministic failure helpers and SIGKILL-checked crash helper
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
