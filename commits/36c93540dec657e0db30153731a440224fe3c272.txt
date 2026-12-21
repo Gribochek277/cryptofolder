@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 36c93540dec657e0db30153731a440224fe3c272
+date: 2026-12-21T21:32:25+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 06: align locked mappings exactly, use locked KDF workspace when allowed, and harden ptrace and memory-scan tests
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
