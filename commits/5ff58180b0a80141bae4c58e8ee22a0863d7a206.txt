@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 5ff58180b0a80141bae4c58e8ee22a0863d7a206
+date: 2026-12-21T07:41:54+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 05: reconcile exchange rollback failure, report temp paths, preserve untaken compaction errors, claim unlock path validation and lock transfer ordering
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
