@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 542da5606b4abaf6f0be59e18661fba2e44974c9
+date: 2026-12-21T02:15:33+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 03: owner-aware access checks, request credential denial, active-op drop ordering, unlock lock after KDF, zeroizing cache invalidation on commit
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
