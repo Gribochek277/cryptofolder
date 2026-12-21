@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 48d86bf7be0aded80cf1f878a8f6196613beb2a0
+date: 2026-12-21T03:45:14+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 03: unlock generation checks, lock error atomicity, cached-only status, atomic FUSE permission checks, readdir pagination, superblock revalidation, cache generation and commit invalidation
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
