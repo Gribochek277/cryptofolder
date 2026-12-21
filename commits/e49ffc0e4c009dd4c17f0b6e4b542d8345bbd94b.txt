@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: e49ffc0e4c009dd4c17f0b6e4b542d8345bbd94b
+date: 2026-12-21T06:02:18+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 05: rollback exchange on directory sync failure, best-effort post-install cleanup, single chunk copy validation, explicit temp lock errors, post-exchange crash tests
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
