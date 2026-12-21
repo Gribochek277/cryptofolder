@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 6783a21c2f0326282707c605cad07f6447188763
+date: 2026-12-21T03:28:50+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 03: lock without Arc unwrap, status cache during drain, owned zeroizing cache copies, mountpoint ownership, permission policy docs and tests
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
