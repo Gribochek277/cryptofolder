@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 66c771a934edd9f666b231bea4f4d7ca5f9fddfc
+date: 2026-12-21T05:20:23+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 05: atomic exchange with rollback on path replacement, lock-order-safe status updates, session compact error path, config error propagation
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
