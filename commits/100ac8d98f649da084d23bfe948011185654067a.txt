@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 100ac8d98f649da084d23bfe948011185654067a
+date: 2026-12-21T08:31:11+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 05: track actual superblock slots, count physical orphan chunks in garbage, return post-install warnings separately, route compact through VaultTarget
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
