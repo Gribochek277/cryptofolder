@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: ccee7195ef59423a8c6a08f8b4e4c4d44f45586e
+date: 2026-12-21T04:14:38+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 05: garbage percentage, atomic compaction, auto-compaction threshold, claim lock refresh and crash tests
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
