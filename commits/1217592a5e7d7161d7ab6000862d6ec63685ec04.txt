@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 1217592a5e7d7161d7ab6000862d6ec63685ec04
+date: 2026-12-21T18:19:23+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 05: compact superblock copies share one head, harden committed log accounting, separate explicit compaction errors, route unsupported commands and isolate crash fixtures
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
