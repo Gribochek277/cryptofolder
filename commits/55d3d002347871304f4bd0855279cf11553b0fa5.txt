@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 55d3d002347871304f4bd0855279cf11553b0fa5
+date: 2026-12-21T20:12:24+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 05: test wrong-password compaction without a live handle and keep the original claim lock across compaction handover
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
