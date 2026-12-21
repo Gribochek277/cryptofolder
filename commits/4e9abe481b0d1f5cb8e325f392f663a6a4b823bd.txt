@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 4e9abe481b0d1f5cb8e325f392f663a6a4b823bd
+date: 2026-12-21T04:04:05+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 04: read-write tree methods, append commits, rw FUSE operations, permissions, statfs and crash tests
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
