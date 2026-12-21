@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 44d1bd62078073e151a3fa7cd9f15f5ff5cf6d48
+date: 2026-12-21T06:33:23+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 05: report post-install cleanup and barrier errors, preserve rollback failure errors, generation-checked session stats, claim lock transfer ordering
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
