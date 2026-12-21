@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 8bd89fabcd0f79df0f0089528f1b6d3cc716041b
+date: 2026-12-21T17:26:43+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 05: bound garbage accounting at committed head, reject ambiguous writable recovery, serialize compaction with lock requests and add crash-recovery regression tests
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
