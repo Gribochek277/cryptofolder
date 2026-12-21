@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: d5d7a1e52362c7259a6a8b171302814bd0bb337c
+date: 2026-12-21T21:23:47+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 06: round locked mappings safely, fail closed on hardening, wipe crypto workspaces, and extend wipe scans
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
