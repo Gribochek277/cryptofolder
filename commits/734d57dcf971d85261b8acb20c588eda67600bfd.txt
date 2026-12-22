@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 734d57dcf971d85261b8acb20c588eda67600bfd
+date: 2026-12-23T01:54:54+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 09: fingerprint ask files and validate reply sockets
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
