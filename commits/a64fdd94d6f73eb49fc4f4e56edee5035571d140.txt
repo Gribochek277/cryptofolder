@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: a64fdd94d6f73eb49fc4f4e56edee5035571d140
+date: 2026-12-22T06:35:46+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 08: make listener waits cancellable and bound logind helpers
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
