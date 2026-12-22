@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 8df21b428f2e1b6bca7523fed696c8a2e588f234
+date: 2026-12-22T02:31:44+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 07: harden uninstall and control socket, add non-FUSE daemon tests
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
