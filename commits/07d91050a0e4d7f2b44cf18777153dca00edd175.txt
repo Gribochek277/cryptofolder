@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 07d91050a0e4d7f2b44cf18777153dca00edd175
+date: 2026-12-22T07:13:09+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 08: require owner readiness before listener subscription is ready
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
