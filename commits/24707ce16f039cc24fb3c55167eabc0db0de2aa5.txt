@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 24707ce16f039cc24fb3c55167eabc0db0de2aa5
+date: 2026-12-22T20:03:26+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 09: resolve executable before agent check and finalize stable ask files
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
