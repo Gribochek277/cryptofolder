@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: ed661bfdc310d9d7183980e01114fa6bd04788e8
+date: 2026-12-22T06:43:49+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 08: remove detached logind helpers and join worker before final lock
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
