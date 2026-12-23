@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: d9ebf0bfe184aee2784e86a6704f038a6e3a6f46
+date: 2026-12-23T02:08:09+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 09: fix signal ABI, private dirs, content digests, and passwd test
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
