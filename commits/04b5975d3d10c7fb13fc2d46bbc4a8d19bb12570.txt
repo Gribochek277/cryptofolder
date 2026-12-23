@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 04b5975d3d10c7fb13fc2d46bbc4a8d19bb12570
+date: 2026-12-23T09:59:44+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 09: require bounded outputs and expiry, verify marker ownership
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
