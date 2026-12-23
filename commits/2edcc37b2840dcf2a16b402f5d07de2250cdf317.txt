@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 2edcc37b2840dcf2a16b402f5d07de2250cdf317
+date: 2026-12-23T09:46:22+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 09: ignore non-cf asks, verify agent uid, enforce masking, and order prompt test
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
