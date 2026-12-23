@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: af13ee716c706b8fc5c1aa2900acb97b0f41be22
+date: 2026-12-23T09:43:26+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 09: capture socket identity, bound timeouts at 90s, and pin CF_ROFI
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
