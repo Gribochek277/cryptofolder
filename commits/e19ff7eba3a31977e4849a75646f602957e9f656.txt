@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: e19ff7eba3a31977e4849a75646f602957e9f656
+date: 2026-12-23T02:28:07+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 09: opt-in test channel, fd containment, rofi failure retry, and bidi range
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
