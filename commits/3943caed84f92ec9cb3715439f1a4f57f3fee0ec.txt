@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 3943caed84f92ec9cb3715439f1a4f57f3fee0ec
+date: 2026-12-23T10:30:37+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 09: fall back on vanished TTY, lock agent marker, and bound rofi secrets
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
