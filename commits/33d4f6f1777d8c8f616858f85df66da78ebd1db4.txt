@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 33d4f6f1777d8c8f616858f85df66da78ebd1db4
+date: 2026-12-23T16:14:59+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+prompt: fall back to askpass from raw terminal programs
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
