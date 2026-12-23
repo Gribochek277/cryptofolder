@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: d99c659c77997077e75e98e4bd629a109d66917a
+date: 2026-12-23T10:02:50+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 09: bound rofi retries and require an actual marker lock
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
