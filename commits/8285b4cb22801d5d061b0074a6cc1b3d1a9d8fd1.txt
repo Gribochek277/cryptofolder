@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 8285b4cb22801d5d061b0074a6cc1b3d1a9d8fd1
+date: 2026-12-23T10:42:12+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 09: mark acceptance criteria done
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
