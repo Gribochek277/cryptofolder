@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: fa9c60ac731e869e98d215d7e52078b4d0b5e4fb
+date: 2026-12-23T15:07:22+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+session: make LOCKED placeholder a directory that opens the gate
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
