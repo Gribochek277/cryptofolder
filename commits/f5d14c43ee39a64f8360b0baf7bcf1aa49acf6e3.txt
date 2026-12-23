@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: f5d14c43ee39a64f8360b0baf7bcf1aa49acf6e3
+date: 2026-12-23T15:46:49+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+vault: create containers with mode 0600 and document integrity limits
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
