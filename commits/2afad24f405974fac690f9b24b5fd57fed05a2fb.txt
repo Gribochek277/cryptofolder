@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 2afad24f405974fac690f9b24b5fd57fed05a2fb
+date: 2026-12-23T02:11:35+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 09: validate ask-file identity through rofi and reject malformed fields
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
