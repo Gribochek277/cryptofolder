@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 9d16b5dcbe838255facbd3760f0c7b172b32b7d1
+date: 2026-12-23T16:02:02+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+session: open the unlock gate when opening the locked root directory
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
