@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 4437d08603797b33c111c645272270fe25926a18
+date: 2026-12-23T19:48:25+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+session: prompt only when LOCKED is opened, not on the root listing
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
