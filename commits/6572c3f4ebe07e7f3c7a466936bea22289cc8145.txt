@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 6572c3f4ebe07e7f3c7a466936bea22289cc8145
+date: 2026-12-23T02:18:21+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 09: enforce reply socket containment, marker lock, private runtime, and bidi stripping
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
