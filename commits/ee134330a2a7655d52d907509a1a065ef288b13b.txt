@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: ee134330a2a7655d52d907509a1a065ef288b13b
+date: 2026-12-23T15:50:28+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+remount: allow changing the registry mount point
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
