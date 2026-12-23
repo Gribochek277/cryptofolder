@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: eebd07d06d6cb319b37cee7d8ce8643da8304dd3
+date: 2026-12-23T12:24:40+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+ticket 11: acceptance cycle, 10 GiB benchmark, and aligned documentation
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
