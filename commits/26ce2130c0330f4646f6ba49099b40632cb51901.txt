@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 26ce2130c0330f4646f6ba49099b40632cb51901
+date: 2026-12-23T13:28:58+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+fix adopt relative path and document every command in help
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
