@@ -1,0 +1,14 @@
+repository: serhii/cryptofolder
+commit: 7a92f3923ef6103da47169c2272efb1ce97db2d2
+date: 2026-12-29T03:04:59+02:00
+author: Serhii <36171312+Gribochek277@users.noreply.github.com>
+branches: main
+
+message:
+session: answer folder metadata probes without the unlock gate
+
+---
+Source code is NOT published on GitHub.
+My code is hosted on a private server - this repository only reflects my working activity.
+README (if any) is available in the repo root.
+If you need the code, email: sergeyalpatov1@gmail.com
